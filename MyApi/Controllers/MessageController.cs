@@ -20,7 +20,7 @@ public class MessageController : ControllerBase
     [HttpPost(Name = "PostMessage")]
     public async Task<IActionResult> Post([FromBody] string message)
     {
-        Console.WriteLine($"The message is: {message}");
+        Console.WriteLine($"The message content is: {message}");
 
         await _msgService.PublishMessage(message);
 
