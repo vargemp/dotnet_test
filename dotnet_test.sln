@@ -11,13 +11,17 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Reader", "Reader\Reader.csp
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyApiTests", "Tests\MyApiTests\MyApiTests.csproj", "{B03FC3FD-9410-4998-9412-3E288195A054}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyApi.Tests", "Tests\MyApiTests\MyApi.Tests.csproj", "{B03FC3FD-9410-4998-9412-3E288195A054}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyWorkerService", "MyWorkerService\MyWorkerService.csproj", "{F6234E4E-E676-4BCD-9B8B-18BFBF080108}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebhookReceiver", "WebhookReceiver\WebhookReceiver.csproj", "{7BD3878D-09AA-4A66-BE95-6542E44BD276}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MassTransitTest", "MassTransitTest\MassTransitTest.csproj", "{2CD82491-A873-4FB7-B528-FF1E09222CD8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspireAppHost", "AspireAppHost\AspireAppHost.csproj", "{645F4BF7-0C2C-4618-8D3E-A8384A8EE421}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{36A58DCF-C192-4CC1-ABD5-692AC009B1B7}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -113,6 +117,30 @@ Global
 		{2CD82491-A873-4FB7-B528-FF1E09222CD8}.Release|x64.Build.0 = Release|Any CPU
 		{2CD82491-A873-4FB7-B528-FF1E09222CD8}.Release|x86.ActiveCfg = Release|Any CPU
 		{2CD82491-A873-4FB7-B528-FF1E09222CD8}.Release|x86.Build.0 = Release|Any CPU
+		{645F4BF7-0C2C-4618-8D3E-A8384A8EE421}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{645F4BF7-0C2C-4618-8D3E-A8384A8EE421}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{645F4BF7-0C2C-4618-8D3E-A8384A8EE421}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{645F4BF7-0C2C-4618-8D3E-A8384A8EE421}.Debug|x64.Build.0 = Debug|Any CPU
+		{645F4BF7-0C2C-4618-8D3E-A8384A8EE421}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{645F4BF7-0C2C-4618-8D3E-A8384A8EE421}.Debug|x86.Build.0 = Debug|Any CPU
+		{645F4BF7-0C2C-4618-8D3E-A8384A8EE421}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{645F4BF7-0C2C-4618-8D3E-A8384A8EE421}.Release|Any CPU.Build.0 = Release|Any CPU
+		{645F4BF7-0C2C-4618-8D3E-A8384A8EE421}.Release|x64.ActiveCfg = Release|Any CPU
+		{645F4BF7-0C2C-4618-8D3E-A8384A8EE421}.Release|x64.Build.0 = Release|Any CPU
+		{645F4BF7-0C2C-4618-8D3E-A8384A8EE421}.Release|x86.ActiveCfg = Release|Any CPU
+		{645F4BF7-0C2C-4618-8D3E-A8384A8EE421}.Release|x86.Build.0 = Release|Any CPU
+		{36A58DCF-C192-4CC1-ABD5-692AC009B1B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36A58DCF-C192-4CC1-ABD5-692AC009B1B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36A58DCF-C192-4CC1-ABD5-692AC009B1B7}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{36A58DCF-C192-4CC1-ABD5-692AC009B1B7}.Debug|x64.Build.0 = Debug|Any CPU
+		{36A58DCF-C192-4CC1-ABD5-692AC009B1B7}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{36A58DCF-C192-4CC1-ABD5-692AC009B1B7}.Debug|x86.Build.0 = Debug|Any CPU
+		{36A58DCF-C192-4CC1-ABD5-692AC009B1B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36A58DCF-C192-4CC1-ABD5-692AC009B1B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36A58DCF-C192-4CC1-ABD5-692AC009B1B7}.Release|x64.ActiveCfg = Release|Any CPU
+		{36A58DCF-C192-4CC1-ABD5-692AC009B1B7}.Release|x64.Build.0 = Release|Any CPU
+		{36A58DCF-C192-4CC1-ABD5-692AC009B1B7}.Release|x86.ActiveCfg = Release|Any CPU
+		{36A58DCF-C192-4CC1-ABD5-692AC009B1B7}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

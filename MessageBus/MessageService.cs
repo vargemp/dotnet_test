@@ -33,7 +33,7 @@ public class MessageService : IAsyncDisposable
         }
 
         if (connection == null)
-            throw new Exception("Failed to connect to RabbitMQ after multiple attempts.");
+
 
         channel = connection.CreateChannelAsync().Result;
 
